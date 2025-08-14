@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Good Morning Cover</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1470&q=80') no-repeat center center/cover;
+            overflow: hidden;
+        }
+
+        .cover-box {
+            text-align: center;
+            color: white;
+            padding: 50px;
+            border-radius: 20px;
+            background: rgba(0, 0, 0, 0.3); /* semi-transparent overlay for readability */
+            box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+        }
+
+        h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 5px rgba(0,0,0,0.6);
+        }
+
+        p {
+            font-size: 20px;
+            margin-bottom: 30px;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+        }
+
+        button {
+            padding: 15px 30px;
+            font-size: 20px;
+            border: none;
+            border-radius: 15px;
+            cursor: pointer;
+            background-color: #ffb347;
+            color: white;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background-color: #ff9100;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+    <div class="cover-box">
+        <h1>🌅 Good Morning! 🌞</h1>
+        <p>Click below to see a special message for you 🌷</p>
+        <button onclick="location.href='/morning'">Open Message</button>
+    </div>
+</body>
+</html>
